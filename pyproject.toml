@@ -1,0 +1,12 @@
+# (recomendado)
+[tool.lint.ruff]
+select = ["E", "F", "I"]
+line-length = 88
+exclude = ["tests/"]
+
+
+[tool.mypy]
+python_version = "3.12"
+strict = true                  # Activa todas las comprobaciones estrictas
+files = ["src"]                # Directorios a analizar
+ignore_missing_imports = true   # Opcional, para librerías sin stubs
